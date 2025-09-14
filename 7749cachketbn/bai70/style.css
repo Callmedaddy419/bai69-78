@@ -1,0 +1,10 @@
+.box {
+    height: 100vh;
+    background-image: url(./bg/tronsuat.png), url(./bg/nen.webp);
+    /* background-image: none; */
+    /* background-repeat: no-repeat; */
+    /* background-repeat: repeat-x;
+    background-repeat: repeat-y;
+    background-repeat: repeat; */
+  }
+  
